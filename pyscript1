@@ -1,0 +1,9 @@
+#created in github
+import numpy as np
+import torch
+
+a = np.array([1,2,3])
+print("Numpy:", a)
+
+t = torch.tensor([1,2,3])
+print("Torch:", t)
